@@ -23,8 +23,10 @@ try {
       if (!id) continue;
       const by = ((desc.match(/🙋\s*([^\n]{1,20}?)\s*님이\s*맡긴/) || [])[1] || '').trim();
       const post = (desc.match(/https?:\/\/(?:www\.)?sharehows\.com\/(?!somi\b)[^\s)]+/i) || [])[0] || '';
+      const was = seen.get(id) || {};
       seen.set(id, {
         id,
+        ...(was.kind ? { kind: was.kind } : {}),
         title: dec((e.match(/<title>([^<]*)/) || [])[1] || ''),
         published: (e.match(/<published>([^<]+)/) || [])[1] || '',
         by, post,
@@ -36,6 +38,16 @@ try {
   let n = 0;
   if (PLAYLIST) { try { const x = await feed('playlist_id=' + PLAYLIST); n += (x.match(/<entry>/g) || []).length; add(x, true); } catch (e) { errs.push(String(e.message)); } }
   try { add(await feed('channel_id=' + CH), false); } catch (e) { errs.push(String(e.message)); }
+  // 쇼츠/롱폼 구분: youtube.com/shorts/ID 가 그대로 열리면(200) 쇼츠, /watch 로 넘기면(3xx) 롱폼.
+  // 한 번 정해지면 다음에도 그대로 씀. 확인 못 하면 kind 없이 두고 다음 회차에 다시 봄(허브는 kind 없으면 쇼츠로 보여 줌).
+  for (const e of seen.values()) {
+    if (e.kind) continue;
+    try {
+      const r = await fetch('https://www.youtube.com/shorts/' + e.id, { method: 'HEAD', redirect: 'manual', headers: { 'User-Agent': 'Mozilla/5.0 (sharehows-data)' } });
+      if (r.status === 200) e.kind = 'short';
+      else if (r.status >= 300 && r.status < 400 && /\/watch\?v=/.test(r.headers.get('location') || '')) e.kind = 'long';
+    } catch {}
+  }
   out.playlist_entries = n;
   if (errs.length) out.error = errs.join('; ');
   out.episodes = [...seen.values()].sort((a, b) => (b.published || '').localeCompare(a.published || ''));
