@@ -36,7 +36,11 @@ try {
   if (!r.ok) throw new Error('HTTP ' + r.status);
   const txt = await r.text();
   let j; try { j = JSON.parse(txt); } catch { throw new Error('not JSON: ' + txt.slice(0, 80)); }
-  out.noro_weekly = { raw_keys: Object.keys(j).slice(0, 10), raw: JSON.stringify(j).slice(0, 4000) };
+  // The table has one column per pathogen; 노로바이러스 is COLUMN16 (checked 2026-12-06: 2025-W01 = 369).
+  const weeks = ((j.value && j.value.data) || []).map((d) => ({ y: Number(d.TITLE), w: Number(d.SUBTITLE), n: Number(d.COLUMN16) }))
+    .filter((d) => Number.isFinite(d.n));
+  if (weeks.length < 10) throw new Error('too few weeks');
+  out.noro_weekly = { weeks };
   out.sources.noro_weekly = '질병관리청 감염병포털 장관감염증 표본감시';
 } catch (e) { keep('noro_weekly', e); }
 
