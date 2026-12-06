@@ -1,0 +1,12 @@
+name: oyster-reach-test
+on:
+  push:
+    branches: [claude/project-thread-8xzfjz]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/oyster.mjs && head -c 3000 out/oyster.json
