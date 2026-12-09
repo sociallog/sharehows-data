@@ -1,0 +1,969 @@
+{
+ "_설명": "사람별빛 별 명부. 별 글(/gyeot/<slug>/) 하나에 한 줄. sns=쉐어하우스가 올린 이 사람 게시물 주소, likes=그 게시물들 좋아요(공감) 합, views=보인 횟수 합, asOf=숫자 기준일, engage=아래 참여 칸 설정(반응 단어·투표·한 줄). 테마가 이 파일을 읽어 모든 별 글에 자동으로 붙임. 숫자가 없으면 그 줄은 숨김. 새 별 글을 올리면 여기에 한 줄 추가.",
+ "updated": "2026-12-09",
+ "stars": {
+  "bangjh": {
+   "name": "방정환",
+   "star": "bangjh",
+   "sns": [
+    "https://www.youtube.com/watch?v=VYS_kInGBJw",
+    "https://www.facebook.com/ShareHows.tips/posts/1543141537847458",
+    "https://www.threads.com/@sharehows/post/DfZdVOWAQ4S"
+   ],
+   "likes": 12,
+   "views": 2265,
+   "asOf": "2026-12-09",
+   "engage": {
+    "name": "방정환",
+    "words": [
+     "고마워요",
+     "존경해요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "방정환이 남긴 것 가운데 무엇이 가장 마음에 남았나요?",
+     "options": [
+      "아이를 높여 부른 말 '어린이'",
+      "\"내려다보지 마시고 쳐다보아 주시오\"라는 부탁",
+      "어린이날과 잡지 『어린이』"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "나는 어릴 때 어른에게 ___ 라는 말을 듣고 싶었어요"
+   }
+  },
+  "asakawa-takumi": {
+   "name": "아사카와 다쿠미",
+   "star": "asakawa",
+   "sns": [
+    "https://www.facebook.com/300333870297681_1580355840792694",
+    "https://www.threads.com/@sharehows/post/DguDAr-gaaT"
+   ],
+   "likes": 118,
+   "views": 3500,
+   "asOf": "2026-12-09",
+   "engage": {
+    "name": "아사카와 다쿠미",
+    "words": [
+     "고마워요",
+     "처음 알았어요",
+     "존경해요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "아사카와 다쿠미의 이야기에서 무엇이 가장 마음에 남았나요?",
+     "options": [
+      "헐벗은 산에 잣나무 씨앗을 틔운 일",
+      "조선의 소반과 그릇을 아끼고 기록한 일",
+      "한국 사람들이 지금까지 지켜 온 그의 무덤"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "나는 ___ 대목에서 마음이 멈췄어요"
+   }
+  },
+  "kimmingi": {
+   "name": "김민기",
+   "star": "kimmingi",
+   "sns": [],
+   "engage": {
+    "name": "김민기",
+    "words": [
+     "고마워요",
+     "존경해요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "김민기의 어떤 모습이 가장 마음에 남았나요?",
+     "options": [
+      "스무 살에 만든 「아침이슬」",
+      "스스로를 '뒷것'이라 부르며 지킨 학전",
+      "돈이 되는 공연을 멈추고 올린 어린이극"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "김민기에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "kim-mingi-backstage-songs": {
+   "name": "김민기",
+   "star": "kimmingi",
+   "sns": [],
+   "engage": {
+    "name": "김민기",
+    "words": [
+     "고마워요",
+     "존경해요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "김민기의 노래와 무대 중 무엇이 가장 마음에 남았나요?",
+     "options": [
+      "「아침이슬」",
+      "「상록수」",
+      "「지하철 1호선」과 학전의 무대"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "나는 ___ 을(를) 들으면 김민기가 떠올라요"
+   }
+  },
+  "ahnjunggeun": {
+   "name": "안중근",
+   "star": "ahnjunggeun",
+   "sns": [
+    "https://www.facebook.com/ShareHows.tips/posts/1525892286239050",
+    "https://www.facebook.com/ShareHows.tips/posts/1533364842158461"
+   ],
+   "likes": 1474,
+   "views": 62735,
+   "asOf": "2026-12-09",
+   "engage": {
+    "name": "안중근",
+    "words": [
+     "존경해요",
+     "고마워요",
+     "잊지 않을게요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "안중근 의사의 이야기에서 무엇이 가장 마음에 남았나요?",
+     "options": [
+      "하얼빈역의 그날 아침",
+      "뼈를 고국으로 옮겨 달라던 마지막 부탁",
+      "116년째 비어 있는 효창공원의 무덤"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "안중근 의사에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "jesse-brown-thomas-hudner": {
+   "name": "제시 브라운·토머스 허드너",
+   "star": "jessebrown",
+   "sns": [
+    "https://www.facebook.com/300333870297681_1579873000840978",
+    "https://www.threads.com/@sharehows/post/DgrKpfDAXLg"
+   ],
+   "likes": 107,
+   "views": 6901,
+   "asOf": "2026-12-09",
+   "engage": {
+    "name": "제시 브라운·토머스 허드너",
+    "words": [
+     "존경해요",
+     "고마워요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "두 조종사 이야기에서 무엇이 가장 마음에 남았나요?",
+     "options": [
+      "불타는 동료 곁에 일부러 내려앉은 허드너",
+      "미 해군 첫 흑인 항공모함 조종사 제시 브라운",
+      "63년 뒤 다시 북으로 그를 찾으러 간 허드너"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "나는 ___ 대목에서 마음이 멈췄어요"
+   }
+  },
+  "sergeant-reckless": {
+   "name": "아침해(레클리스)",
+   "star": "reckless",
+   "sns": [
+    "https://www.facebook.com/300333870297681_1580331687461776",
+    "https://www.threads.com/@sharehows/post/DgsM-WUAV0f"
+   ],
+   "likes": 15,
+   "views": 835,
+   "asOf": "2026-12-09",
+   "engage": {
+    "name": "레클리스(아침해)",
+    "words": [
+     "고마워요",
+     "처음 알았어요",
+     "마음이 아파요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "레클리스 이야기에서 무엇이 가장 마음에 남았나요?",
+     "options": [
+      "누이의 의족값을 위해 말을 떠나보낸 소년",
+      "하루 51번, 포탄 386발을 나른 날",
+      "하사 계급장을 받고 끝까지 곁에 둔 군인들"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "나는 ___ 대목에서 마음이 멈췄어요"
+   }
+  },
+  "kimbokdong": {
+   "name": "김복동",
+   "star": "kimbokdong",
+   "sns": [],
+   "engage": {
+    "name": "김복동",
+    "words": [
+     "고마워요",
+     "잊지 않을게요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "김복동 할머니의 어떤 모습이 가장 마음에 남았나요?",
+     "options": [
+      "27년 동안 멈추지 않은 증언",
+      "다른 나라 피해 여성들 곁에 선 나비기금",
+      "끝까지 일본 정부의 사죄를 요구한 모습"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "김복동 할머니에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "kimhaksun": {
+   "name": "김학순",
+   "star": "kimhaksun",
+   "sns": [],
+   "engage": {
+    "name": "김학순",
+    "words": [
+     "고마워요",
+     "잊지 않을게요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "김학순 할머니의 증언에서 무엇이 가장 마음에 남았나요?",
+     "options": [
+      "자기 이름을 걸고 처음 말한 용기",
+      "그 뒤 이어진 피해자 240명의 신고",
+      "그날이 기림의 날이 된 것"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "김학순 할머니에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "ahnbyungha": {
+   "name": "안병하",
+   "star": "ahnbyungha",
+   "sns": [
+    "https://www.facebook.com/ShareHows.tips/posts/1523007419860870"
+   ],
+   "likes": 7377,
+   "views": 396972,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "안병하",
+    "words": [
+     "존경해요",
+     "고마워요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "안병하 경찰국장의 어떤 모습이 가장 마음에 남았나요?",
+     "options": [
+      "시민에게 무기를 쓰지 말라고 한 명령",
+      "고문을 당하고도 지킨 자기 판단",
+      "37년 만에 경찰 영웅으로 다시 불린 이름"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "안병하 국장에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "hungnam-evacuation-1950": {
+   "name": "흥남 철수",
+   "star": "larue",
+   "sns": [
+    "https://www.youtube.com/watch?v=j9kNEjkWdXQ"
+   ]
+  },
+  "mckenzie": {
+   "name": "프레더릭 매켄지",
+   "star": "mckenzie",
+   "sns": [
+    "https://www.facebook.com/ShareHows.tips/posts/1570071775154434",
+    "https://www.threads.com/@sharehows/post/DgUlWXRgUGF"
+   ],
+   "likes": 1164,
+   "views": 41007,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "프레더릭 매켄지",
+    "words": [
+     "고마워요",
+     "처음 알았어요",
+     "기억할게요",
+     "존경해요"
+    ],
+    "poll": {
+     "q": "매켄지 기자의 어떤 모습이 가장 마음에 남았나요?",
+     "options": [
+      "불탄 마을을 지나 직접 의병을 찾아간 일",
+      "지금 남은 거의 유일한 의병 사진을 찍은 일",
+      "일제의 침탈을 책으로 세계에 알린 일"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "매켄지 기자에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "statue-of-peace-we-will-protect-you": {
+   "name": "소녀상",
+   "star": null,
+   "sns": [],
+   "engage": {
+    "name": "소녀상",
+    "words": [
+     "기억할게요",
+     "뭉클해요",
+     "처음 알았어요",
+     "고마워요"
+    ],
+    "line": "소녀상 앞을 지날 때 ___ 하고 싶어요"
+   }
+  },
+  "parkjahye": {
+   "name": "박자혜",
+   "star": "parkjahye",
+   "sns": [
+    "https://www.facebook.com/ShareHows.tips/posts/1573617581466520",
+    "https://www.threads.com/@sharehows/post/DgfafWXgVa8"
+   ],
+   "likes": 778,
+   "views": 39382,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "박자혜",
+    "words": [
+     "존경해요",
+     "고마워요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "박자혜의 어떤 모습이 가장 마음에 남았나요?",
+     "options": [
+      "총독부 병원 간호사들과 부른 만세",
+      "남편 신채호와 함께한 독립운동",
+      "손님이 오지 않아도 지킨 '산파 박자혜' 간판"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "박자혜 선생에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "michaelcaine": {
+   "name": "마이클 케인",
+   "star": "michaelcaine",
+   "sns": [],
+   "likes": 924,
+   "views": 33096,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "마이클 케인",
+    "words": [
+     "고마워요",
+     "처음 알았어요",
+     "기억할게요",
+     "존경해요"
+    ],
+    "poll": {
+     "q": "마이클 케인의 이야기에서 무엇이 가장 놀라웠나요?",
+     "options": [
+      "열아홉 살에 한국 최전선에 섰던 일",
+      "포위된 밤에 적진 쪽으로 돌아 나온 일",
+      "세계적인 배우가 된 뒤에도 한국전쟁을 말한 것"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "나는 ___ 이 가장 놀라웠어요"
+   }
+  },
+  "parkincheol": {
+   "name": "박명렬·박인철",
+   "star": "parkincheol",
+   "sns": [
+    "https://www.facebook.com/ShareHows.tips/posts/1572579018237043",
+    "https://www.threads.com/@sharehows/post/Dgb-CFVASZA"
+   ],
+   "likes": 1744,
+   "views": 152758,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "박인철",
+    "words": [
+     "존경해요",
+     "고마워요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "박명렬·박인철 부자의 이야기에서 무엇이 가장 마음에 남았나요?",
+     "options": [
+      "아버지가 날던 하늘을 아들이 다시 지킨 일",
+      "아버지 곁에 나란히 잠든 두 사람",
+      "16년 만에 아들이 불러 본 \"엄마\""
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "나는 ___ 대목에서 마음이 멈췄어요"
+   }
+  },
+  "choimyeongseok": {
+   "name": "최명석",
+   "star": "choimyeongseok",
+   "sns": [
+    "https://www.facebook.com/ShareHows.tips/posts/1563374772490801",
+    "https://www.threads.com/@sharehows/post/DgMaUgJAQiQ"
+   ],
+   "likes": 1033,
+   "views": 16994,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "최명석",
+    "words": [
+     "존경해요",
+     "든든해요",
+     "처음 알았어요",
+     "응원해요"
+    ],
+    "poll": {
+     "q": "최명석 원장의 어떤 모습이 가장 마음에 남았나요?",
+     "options": [
+      "바다 위에서 환자를 잃고 섬에 남기로 한 일",
+      "주민 6,300명의 응급실을 혼자 지켜 온 18년",
+      "\"조금만 더\" 하며 지금도 섬을 떠나지 않는 모습"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "최명석 원장에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "women-who-gave-their-lives-to-korea": {
+   "name": "이 땅에 생을 바친 여성들",
+   "star": null,
+   "sns": []
+  },
+  "kimhajong": {
+   "name": "김하종",
+   "star": "kimhajong",
+   "sns": [
+    "https://www.facebook.com/ShareHows.tips/posts/1543273441167601",
+    "https://www.threads.com/@sharehows/post/DfWBerJgTc2",
+    "https://www.instagram.com/p/DfWBlbsEpV5/"
+   ],
+   "likes": 219,
+   "views": 34713,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "김하종",
+    "words": [
+     "존경해요",
+     "고마워요",
+     "처음 알았어요",
+     "응원해요"
+    ],
+    "poll": {
+     "q": "김하종 신부의 어떤 모습이 가장 마음에 남았나요?",
+     "options": [
+      "밥 위에 케이크 한 조각을 올려 준 마음",
+      "외환위기 뒤 28년 동안 문을 연 안나의 집",
+      "조롱 댓글에도 흔들리지 않은 모습"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "김하종 신부에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "parksoondeok": {
+   "name": "박순덕",
+   "star": "parksoondeok",
+   "sns": [
+    "https://www.facebook.com/ShareHows.tips/posts/1562761772552101",
+    "https://www.threads.com/@sharehows/post/DgEr8LGAdr9",
+    "https://www.instagram.com/p/DgFk5jhD8Om/"
+   ],
+   "likes": 105,
+   "views": 13597,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "박순덕",
+    "words": [
+     "존경해요",
+     "뭉클해요",
+     "처음 알았어요",
+     "응원해요"
+    ],
+    "poll": {
+     "q": "박순덕 할머니 이야기에서 가장 마음에 남은 건?",
+     "options": [
+      "폐지와 깡통을 팔아 모은 장학금",
+      "아흔에 학생 29명에게 직접 건넨 장학증서",
+      "\"공부하고 싶었던 마음\"을 학생들에게 건넨 말"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "박순덕 할머니께 ___ 라고 말하고 싶어요"
+   }
+  },
+  "christmas-seal-korea-origin": {
+   "name": "김점동",
+   "star": null,
+   "sns": [],
+   "engage": {
+    "name": "김점동",
+    "words": [
+     "뭉클해요",
+     "고마워요",
+     "처음 알았어요",
+     "씰 사고 싶어요"
+    ],
+    "poll": {
+     "q": "이 이야기에서 가장 마음에 남은 사람은 누구인가요?",
+     "options": [
+      "졸업 3주 전 남편을 보내고 혼자 돌아온 김점동",
+      "그 죽음을 보고 결핵 의사가 된 셔우드 홀",
+      "끊긴 씰을 다시 찍은 문창모"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "올해 크리스마스 씰을 보면 ___ 생각이 날 것 같아요"
+   }
+  },
+  "kim-sin-gon": {
+   "name": "김신곤",
+   "star": "kimsingon",
+   "sns": [
+    "https://www.instagram.com/p/DgCAuxmjwte/",
+    "https://www.facebook.com/ShareHows.tips/posts/1561232866038325",
+    "https://www.threads.com/@sharehows/post/DgAEwZ7Afk6"
+   ],
+   "likes": 151,
+   "views": 42028,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "김신곤",
+    "words": [
+     "존경해요",
+     "든든해요",
+     "처음 알았어요",
+     "응원해요"
+    ],
+    "poll": {
+     "q": "김신곤 교수의 어떤 모습이 가장 마음에 남았나요?",
+     "options": [
+      "18년 동안 탈북민 건강 기록을 쌓은 끈기",
+      "먼저 떠난 제자 안수현을 책으로 남긴 일",
+      "지금도 현장에서 연구를 이어 가는 모습"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "김신곤 교수에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "margaritha-pissarek": {
+   "name": "마가렛 피사렉",
+   "star": "margaret",
+   "sns": [
+    "https://www.instagram.com/p/DgCGAmfDxsD/",
+    "https://www.facebook.com/ShareHows.tips/posts/1562269872601291",
+    "https://www.threads.com/@sharehows/post/DgCFdXdgdJ-"
+   ],
+   "likes": 695,
+   "views": 18271,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "마가렛 피사렉",
+    "words": [
+     "뭉클해요",
+     "고마워요",
+     "존경해요",
+     "처음 알았어요"
+    ],
+    "poll": {
+     "q": "마가렛 간호사의 삶에서 가장 오래 남는 장면은?",
+     "options": [
+      "새벽마다 끓여 나른 우유",
+      "39년 동안 받지 않은 월급",
+      "마지막엔 몸까지 의학 연구에 맡긴 일"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "마가렛 간호사에게 ___ 라고 전하고 싶어요"
+   }
+  },
+  "marianne-stoeger": {
+   "name": "마리안느 스퇴거",
+   "star": "marianne",
+   "sns": [
+    "https://www.instagram.com/p/DgCGAmfDxsD/",
+    "https://www.facebook.com/ShareHows.tips/posts/1562269872601291",
+    "https://www.threads.com/@sharehows/post/DgCFdXdgdJ-"
+   ],
+   "likes": 695,
+   "views": 18271,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "마리안느 스퇴거",
+    "words": [
+     "뭉클해요",
+     "고마워요",
+     "존경해요",
+     "반가워요"
+    ],
+    "poll": {
+     "q": "마리안느 간호사의 어떤 모습이 가장 마음에 남았나요?",
+     "options": [
+      "장갑 없이 상처를 닦던 손",
+      "편지 한 장만 남기고 조용히 떠난 마음",
+      "11년 만에 섬으로 돌아온 날"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "마리안느 간호사에게 ___ 라고 전하고 싶어요"
+   }
+  },
+  "ahnsoohyun": {
+   "name": "안수현",
+   "star": "ahnsoohyun",
+   "sns": [
+    "https://www.instagram.com/p/Df_NahCD70g/",
+    "https://www.threads.com/@sharehows/post/Df9psmege8m"
+   ],
+   "likes": 1720,
+   "views": 36752,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "안수현",
+    "words": [
+     "뭉클해요",
+     "존경해요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "모두가 떠난 자리에 혼자 남을 수 있을까요?",
+     "options": [
+      "나도 남았을 것 같다",
+      "남고 싶지만 어려울 것 같다",
+      "동료들과 함께 움직였을 것 같다"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요"
+    },
+    "line": "나는 ___ 때문에 이쪽을 골랐어요"
+   }
+  },
+  "leegahoe": {
+   "name": "이가회",
+   "star": "leegahoe",
+   "sns": [
+    "https://www.threads.com/@sharehows/post/Df_kJPiAeAs"
+   ],
+   "likes": 1772,
+   "views": 137828,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "이가회",
+    "words": [
+     "멋있어요",
+     "든든해요",
+     "처음 알았어요",
+     "응원해요"
+    ],
+    "poll": {
+     "q": "이가회 아나운서의 어떤 모습이 가장 멋있었나요?",
+     "options": [
+      "무대 끝 칼각 \"필승\" 경례",
+      "해군 시절을 당당히 밝히는 모습",
+      "통역장교에서 KBS 경인까지 온 길"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "나는 ___ 모습이 가장 멋있었어요"
+   }
+  },
+  "independence-activist-ho-sihan-passport": {
+   "name": "호시한",
+   "star": "hosihan",
+   "sns": [
+    "https://www.threads.com/@sharehows/post/DfIxB0Fgf7y"
+   ],
+   "likes": 40,
+   "views": 4021,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "호시한",
+    "words": [
+     "뭉클해요",
+     "처음 알았어요",
+     "감사해요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "여권에 적힌 '귀국' 두 글자, 어떤 마음이 드나요?",
+     "options": [
+      "얼마나 돌아오고 싶었을지 느껴진다",
+      "이런 분이 있었는지 처음 알았다",
+      "잊힌 이름들을 더 찾아야겠다"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "당신의 마음"
+    },
+    "line": "호시한 선생의 여권을 보며 ___ 생각이 들었어요"
+   }
+  },
+  "ernest-bethell-daehan-maeil-sinbo": {
+   "name": "어니스트 베델(배설)",
+   "star": "bethell",
+   "sns": [
+    "https://www.threads.com/@sharehows/post/DfRcmijAZmg"
+   ],
+   "likes": 67,
+   "views": 4501,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "베델",
+    "words": [
+     "고마워요",
+     "존경해요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "베델의 어떤 선택이 가장 멋있었나요?",
+     "options": [
+      "해고된 뒤에도 한국에 남기로 한 것",
+      "영국 국적을 신문의 방패로 내준 것",
+      "재판과 옥살이에도 멈추지 않은 것"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "베델에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "frank-schofield-seokhopil": {
+   "name": "프랭크 스코필드(석호필)",
+   "star": "scofield",
+   "sns": [
+    "https://www.threads.com/@sharehows/post/De39xauGPmZ"
+   ],
+   "likes": 624,
+   "views": 79042,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "스코필드",
+    "poll": {
+     "q": "남의 나라의 아픔을 위험을 무릅쓰고 기록하러 갈 수 있을까요?",
+     "options": [
+      "나도 갔을 것 같다",
+      "마음은 있지만 어려울 것 같다",
+      "다른 방법으로 도왔을 것 같다"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요"
+    },
+    "line": "나는 ___ 때문에 이쪽을 골랐어요"
+   }
+  },
+  "lee-siyoung-six-brothers": {
+   "name": "이회영 6형제",
+   "star": "leehoeyoung",
+   "sns": [],
+   "likes": 3014,
+   "views": 144523,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "이회영 6형제",
+    "words": [
+     "존경해요",
+     "뭉클해요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "여섯 형제 이야기에서 가장 마음에 남은 장면은?",
+     "options": [
+      "전 재산을 팔아 한겨울 압록강을 건넌 날",
+      "2천 명을 길러 낸 신흥무관학교",
+      "사진 속 흰 두루마기, 혼자 돌아온 이시영"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "여섯 형제에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "kilnam-chon-korea-internet-1982": {
+   "name": "전길남",
+   "star": "jeongilnam",
+   "sns": [],
+   "likes": 677,
+   "views": 57360,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "전길남",
+    "words": [
+     "대단해요",
+     "고마워요",
+     "처음 알았어요",
+     "응원해요"
+    ],
+    "poll": {
+     "q": "전길남 박사의 어떤 모습이 가장 멋있었나요?",
+     "options": [
+      "한국에 가려고 미국에서 공부한 마음",
+      "반려된 계획을 다시 낸 고집",
+      "라우터를 직접 만들어 낸 연구팀"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "매일 인터넷을 쓰면서 이제 ___ 생각이 날 것 같아요"
+   }
+  },
+  "boston-marathon-1950-korea-sweep": {
+   "name": "함기용·송길윤·최윤칠",
+   "star": "sonkijeong",
+   "sns": [],
+   "likes": 501,
+   "views": 30432,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "함기용·송길윤·최윤칠",
+    "words": [
+     "대단해요",
+     "뭉클해요",
+     "자랑스러워요",
+     "처음 알았어요"
+    ],
+    "poll": {
+     "q": "1950년 보스턴에서 가장 마음에 남은 장면은?",
+     "options": [
+      "\"우리나라는 가난합니다\"라던 손기정 감독",
+      "경련을 참고 끝까지 달린 최윤칠",
+      "열아홉 살 함기용의 우승"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "세 선수에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "an-yong-bok-dokdo": {
+   "name": "안용복",
+   "star": "ahnyongbok",
+   "sns": [
+    "https://www.threads.com/@sharehows/post/DejMx0OjxFS"
+   ],
+   "likes": 114,
+   "views": 9000,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "안용복",
+    "words": [
+     "용감해요",
+     "존경해요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "안용복의 어떤 모습이 가장 인상 깊었나요?",
+     "options": [
+      "끌려갔다 온 뒤에도 다시 바다로 나선 용기",
+      "벌 받을 줄 알면서 \"우리 땅\"이라 외친 것",
+      "나라가 보내지 않았는데도 나선 어부"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "안용복에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "peter-bartholomew-hanok-preservation": {
+   "name": "피터 바돌로뮤",
+   "star": "hanok",
+   "sns": [],
+   "likes": 708,
+   "views": 44127,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "피터 바돌로뮤",
+    "words": [
+     "고마워요",
+     "멋있어요",
+     "처음 알았어요",
+     "기억할게요"
+    ],
+    "poll": {
+     "q": "피터 바돌로뮤의 어떤 모습이 가장 마음에 남았나요?",
+     "options": [
+      "47년을 한 한옥에서 산 삶",
+      "이웃과 함께 소송으로 한옥 43채를 지킨 일",
+      "강릉 선교장에서 시작된 한옥 사랑"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "피터 바돌로뮤에게 ___ 라고 말하고 싶어요"
+   }
+  },
+  "mark-tetto-korean-heritage": {
+   "name": "마크 테토",
+   "star": "tetto",
+   "sns": [],
+   "likes": 7167,
+   "views": 274278,
+   "asOf": "2026-12-06",
+   "engage": {
+    "name": "마크 테토",
+    "words": [
+     "고마워요",
+     "멋있어요",
+     "처음 알았어요",
+     "응원해요"
+    ],
+    "poll": {
+     "q": "마크 테토의 어떤 모습이 가장 멋있었나요?",
+     "options": [
+      "일본에 있던 고려 유물을 사서 돌려준 일",
+      "외국인 첫 경복궁 명예 수문장",
+      "북촌 한옥에서 광화문까지 걸어 출근하는 일상"
+     ],
+     "note": "결과는 일요일 '이번 주 곁' 카드로 소개돼요",
+     "tag": "한 표"
+    },
+    "line": "마크 테토에게 ___ 라고 말하고 싶어요"
+   }
+  }
+ }
+}

@@ -16,3 +16,9 @@ ShareHows 페이지(101 등)가 읽는 **살아 있는 정보**를 한 시간마
 ## 키 넣는 법
 공공데이터포털 키는 **Settings → Secrets and variables → Actions → New repository secret** 에 이름 `DATA_GO_KR_KEY` 로 넣습니다.
 키는 이 저장소 코드나 결과 파일에 절대 쓰지 않습니다.
+
+## 사람별빛 별 명부 (`gyeot/stars.json`)
+- 별 글(/gyeot/<slug>/)마다 SNS 게시물 주소, 공감(좋아요 합)·보인 횟수 합, 기준일, 아래 참여 칸 설정을 한 줄씩 담습니다.
+- 테마(sharehows-theme `partials/sh/gyeot-engage.hbs`)가 `https://raw.githubusercontent.com/sociallog/sharehows-data/main/gyeot/stars.json` 을 읽어 모든 별 글에 공감 줄과 참여 칸을 자동으로 붙입니다. 숫자가 없으면 그 줄은 숨깁니다.
+- 새 별 글을 올리면 여기에 한 줄 추가합니다. 숫자는 매주 월요일에 메트리쿨(페북·인스타)과 스레드 숫자로 갱신합니다.
+- 공개 저장소이므로 이미 공개된 게시물 주소와 숫자만 넣습니다. 초안·미공개 정보는 넣지 않습니다.
