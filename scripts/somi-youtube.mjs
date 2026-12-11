@@ -38,6 +38,30 @@ try {
   let n = 0;
   if (PLAYLIST) { try { const x = await feed('playlist_id=' + PLAYLIST); n += (x.match(/<entry>/g) || []).length; add(x, true); } catch (e) { errs.push(String(e.message)); } }
   try { add(await feed('channel_id=' + CH), false); } catch (e) { errs.push(String(e.message)); }
+  // 재생목록 RSS는 목록 앞쪽(오래된 것부터) 15편만 줘서, 16번째부터 새로 넣은 영상이 빠짐(12-11 쇼츠 3개 누락).
+  // 재생목록 웹 페이지에서 영상 ID를 모두 읽고, 빠진 영상은 영상 페이지에서 제목·올린 날을 읽어 채움.
+  if (PLAYLIST) {
+    try {
+      const UA = { 'User-Agent': 'Mozilla/5.0 (sharehows-data)', 'Accept-Language': 'ko-KR,ko;q=0.9' };
+      const html = await (await fetch('https://www.youtube.com/playlist?list=' + PLAYLIST + '&hl=ko', { headers: UA })).text();
+      // 2026-12 화면: lockupViewModel의 "contentId", 옛 화면: playlistVideoRenderer의 "videoId" (재생목록 페이지에는 목록 영상만 있음)
+      let ids = [...new Set([...html.matchAll(/"contentId":"([\w-]{11})"/g)].map(m => m[1]))];
+      if (!ids.length) ids = [...new Set([...html.matchAll(/"playlistVideoRenderer":\{"videoId":"([\w-]{11})"/g)].map(m => m[1]))];
+      out.playlist_page = ids.length;
+      for (const id of ids.filter(i => !seen.has(i)).slice(0, 20)) {
+        try {
+          const t = await (await fetch('https://www.youtube.com/watch?v=' + id + '&hl=ko', { headers: UA })).text();
+          const title = JSON.parse('"' + ((t.match(/"videoDetails":\{[^}]*?"title":"((?:[^"\\]|\\.)*)"/) || [])[1] || '') + '"');
+          const desc = JSON.parse('"' + ((t.match(/"shortDescription":"((?:[^"\\]|\\.)*)"/) || [])[1] || '') + '"');
+          const published = (t.match(/"uploadDate":"([^"]+)"/) || t.match(/itemprop="uploadDate" content="([^"]+)"/) || [])[1] || '';
+          if (!title) continue;
+          const by = ((desc.match(/🙋\s*([^\n]{1,20}?)\s*님이\s*맡긴/) || [])[1] || '').trim();
+          const post = (desc.match(/https?:\/\/(?:www\.)?sharehows\.com\/(?!somi\b)[^\s)]+/i) || [])[0] || '';
+          seen.set(id, { id, title, published, by, post, views: 0 });
+        } catch {}
+      }
+    } catch (e) { errs.push('playlist page ' + String(e.message)); }
+  }
   // 쇼츠/롱폼 구분: youtube.com/shorts/ID 가 그대로 열리면(200) 쇼츠, /watch 로 넘기면(3xx) 롱폼.
   // 한 번 정해지면 다음에도 그대로 씀. 확인 못 하면 kind 없이 두고 다음 회차에 다시 봄(허브는 kind 없으면 쇼츠로 보여 줌).
   for (const e of seen.values()) {
