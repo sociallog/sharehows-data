@@ -54,10 +54,13 @@ try {
           const title = JSON.parse('"' + ((t.match(/"videoDetails":\{[^}]*?"title":"((?:[^"\\]|\\.)*)"/) || [])[1] || '') + '"');
           const desc = JSON.parse('"' + ((t.match(/"shortDescription":"((?:[^"\\]|\\.)*)"/) || [])[1] || '') + '"');
           const published = (t.match(/"uploadDate":"([^"]+)"/) || t.match(/itemprop="uploadDate" content="([^"]+)"/) || [])[1] || '';
-          if (!title) continue;
+          let ttl = title;
+          // 영상 페이지가 봇 확인 화면 등으로 막히면(Actions에서 생김) 제목은 oEmbed로, 날짜는 처음 본 시각으로
+          if (!ttl) { try { ttl = (await (await fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent('https://www.youtube.com/shorts/' + id))).json()).title || ''; } catch {} }
+          if (!ttl) continue;
           const by = ((desc.match(/🙋\s*([^\n]{1,20}?)\s*님이\s*맡긴/) || [])[1] || '').trim();
           const post = (desc.match(/https?:\/\/(?:www\.)?sharehows\.com\/(?!somi\b)[^\s)]+/i) || [])[0] || '';
-          seen.set(id, { id, title, published, by, post, views: 0 });
+          seen.set(id, { id, title: ttl, published: published || new Date().toISOString(), by, post, views: 0 });
         } catch {}
       }
     } catch (e) { errs.push('playlist page ' + String(e.message)); }
