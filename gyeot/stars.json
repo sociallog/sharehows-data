@@ -1,6 +1,6 @@
 {
  "_설명": "사람별빛 별 명부. 별 글(/gyeot/<slug>/) 하나에 한 줄. sns=쉐어하우스가 올린 이 사람 게시물 주소, likes=그 게시물들 좋아요(공감) 합, views=보인 횟수 합, asOf=숫자 기준일, engage=아래 참여 칸 설정(반응 단어·투표·한 줄). 테마가 이 파일을 읽어 모든 별 글에 자동으로 붙임. 숫자가 없으면 그 줄은 숨김. 새 별 글을 올리면 여기에 한 줄 추가.",
- "updated": "2026-12-09",
+ "updated": "2026-12-14",
  "stars": {
   "bangjh": {
    "name": "방정환",
@@ -41,9 +41,9 @@
     "https://www.facebook.com/300333870297681_1580355840792694",
     "https://www.threads.com/@sharehows/post/DguDAr-gaaT"
    ],
-   "likes": 118,
-   "views": 3500,
-   "asOf": "2026-12-09",
+   "likes": 405,
+   "views": 43732,
+   "asOf": "2026-12-14",
    "engage": {
     "name": "아사카와 다쿠미",
     "words": [
@@ -154,8 +154,8 @@
     "https://www.threads.com/@sharehows/post/DgrKpfDAXLg"
    ],
    "likes": 107,
-   "views": 6901,
-   "asOf": "2026-12-09",
+   "views": 9739,
+   "asOf": "2026-12-14",
    "engage": {
     "name": "제시 브라운·토머스 허드너",
     "words": [
@@ -184,9 +184,9 @@
     "https://www.facebook.com/300333870297681_1580331687461776",
     "https://www.threads.com/@sharehows/post/DgsM-WUAV0f"
    ],
-   "likes": 15,
-   "views": 835,
-   "asOf": "2026-12-09",
+   "likes": 17,
+   "views": 3658,
+   "asOf": "2026-12-14",
    "engage": {
     "name": "레클리스(아침해)",
     "words": [
@@ -564,9 +564,9 @@
     "https://www.facebook.com/ShareHows.tips/posts/1561232866038325",
     "https://www.threads.com/@sharehows/post/DgAEwZ7Afk6"
    ],
-   "likes": 151,
+   "likes": 303,
    "views": 42028,
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-14",
    "engage": {
     "name": "김신곤",
     "words": [
