@@ -6,6 +6,8 @@ const CH = [
   { key: 'sh', name: '쉐어하우스', id: 'UCXXBlFfsU0KpJQFdiZygqXA', url: 'https://www.youtube.com/@ShareHows' },
   { key: 'en', name: 'ShareHows', id: 'UCEsvoW0Ec95lmxPhSF0vWyg', url: 'https://www.youtube.com/@ShareHowsTV', lang: 'en' },
   { key: 'hts', name: 'How To Seoul', id: 'UCcy7MdZMFuoZJrbn7mKih7Q', url: 'https://www.youtube.com/channel/UCcy7MdZMFuoZJrbn7mKih7Q', lang: 'en' },
+  { key: 'gy', name: '사람 별빛', id: 'UCyJgCrpZ42kHBehwiY5xYbA', url: 'https://www.youtube.com/@saramstarlight' },
+  { key: 'tn', name: '틈나행', id: 'UCMiW86RX-1p3mi7AApzkrSw', url: 'https://www.youtube.com/@tumna.travel' },
   { key: 'dc', name: '대처법', id: 'UCBb9HTiHgieWmcX6GHp64dg', url: 'https://www.youtube.com/@%EB%8C%80%EC%B2%98%EB%B2%95' },
 ];
 const PER = 8;

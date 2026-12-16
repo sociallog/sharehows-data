@@ -24,5 +24,5 @@ ShareHows 페이지(101 등)가 읽는 **살아 있는 정보**를 한 시간마
 - 공개 저장소이므로 이미 공개된 게시물 주소와 숫자만 넣습니다. 초안·미공개 정보는 넣지 않습니다.
 
 ## 첫 화면 '방금 올라온 영상' (`yt-latest.json`)
-- `scripts/channels-youtube.mjs`가 쉐하 유튜브 채널(쉐어하우스·ShareHows EN·How To Seoul·대처법) 공개 RSS에서 채널마다 최신 8편을 모아 `data` 브랜치 `yt-latest.json`으로 씁니다. 키 없음, 20분마다.
+- `scripts/channels-youtube.mjs`가 쉐하 유튜브 채널(쉐어하우스·ShareHows EN·How To Seoul·사람 별빛·틈나행·대처법) 공개 RSS에서 채널마다 최신 8편을 모아 `data` 브랜치 `yt-latest.json`으로 씁니다. 키 없음, 20분마다.
 - sharehows.com 첫 화면(sharehows-theme `partials/sh/portal-videos.hbs`)이 읽습니다. 채널을 더하거나 빼려면 스크립트의 `CH`에 한 줄.
