@@ -1,0 +1,435 @@
+{
+ "updated": "2026-12-19T21:43:26.433Z",
+ "channels": [
+  {
+   "key": "sh",
+   "name": "쉐어하우스",
+   "url": "https://www.youtube.com/@ShareHows"
+  },
+  {
+   "key": "en",
+   "name": "ShareHows",
+   "url": "https://www.youtube.com/@ShareHowsTV",
+   "lang": "en"
+  },
+  {
+   "key": "hts",
+   "name": "How To Seoul",
+   "url": "https://www.youtube.com/channel/UCcy7MdZMFuoZJrbn7mKih7Q",
+   "lang": "en"
+  },
+  {
+   "key": "gy",
+   "name": "사람 별빛",
+   "url": "https://www.youtube.com/@saramstarlight"
+  },
+  {
+   "key": "tn",
+   "name": "틈나행",
+   "url": "https://www.youtube.com/@tumna.travel"
+  },
+  {
+   "key": "dc",
+   "name": "대처법",
+   "url": "https://www.youtube.com/@%EB%8C%80%EC%B2%98%EB%B2%95"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8n25jo3eRhc",
+   "ch": "gy",
+   "kind": "short",
+   "title": "북에 아내를 두고 온 의사는, 혼자 만나러 가는 길을 거절했다, 장기려",
+   "published": "2026-12-19T13:10:27+00:00",
+   "post": "https://www.sharehows.com/gyeot/#jangkiryeo",
+   "views": 39
+  },
+  {
+   "id": "pWZN9ahEEOM",
+   "ch": "sh",
+   "kind": "short",
+   "title": "네이버가 대신 사 주고 예약해 주는 앱 냈다… '버드' 되는 것·안 되는 것",
+   "published": "2026-12-19T13:07:01+00:00",
+   "views": 946
+  },
+  {
+   "id": "vT7DKPxGjl4",
+   "ch": "sh",
+   "kind": "short",
+   "title": "올해 동지 팥죽, 먹어도 될까요? 애동지·중동지 차이",
+   "published": "2026-12-19T09:45:34+00:00",
+   "views": 1236
+  },
+  {
+   "id": "v_jpzVbBLw0",
+   "ch": "gy",
+   "kind": "short",
+   "title": "잿더미가 된 마을 사진 한 장을 세계에 보낸 사람, 석호필 스코필드",
+   "published": "2026-12-19T08:32:29+00:00",
+   "post": "https://sharehows.com/gyeot/",
+   "views": 371
+  },
+  {
+   "id": "VYXuYV11ZNg",
+   "ch": "gy",
+   "kind": "long",
+   "title": "그림을 방해하지 말라는 조건을 건 신부, 화가 나혜석",
+   "published": "2026-12-19T07:12:49+00:00",
+   "post": "https://www.sharehows.com/gyeot/na-hyeseok/",
+   "views": 14
+  },
+  {
+   "id": "BmoA0AWfMsw",
+   "ch": "sh",
+   "kind": "short",
+   "title": "두쫀쿠, 몇 월에 제일 많이 찾았을까? 2026 검색어 결산",
+   "published": "2026-12-19T05:00:20+00:00",
+   "views": 898
+  },
+  {
+   "id": "9YZvEQuPFKM",
+   "ch": "hts",
+   "kind": "short",
+   "title": "Seoul's last train might not take you home #shorts",
+   "published": "2026-12-18T09:00:38+00:00",
+   "post": "https://www.sharehows.com/korea-first-trip-101/",
+   "views": 76
+  },
+  {
+   "id": "_nDu6ZaRjBE",
+   "ch": "sh",
+   "kind": "short",
+   "title": "부모님 독감 주사, 맞으셨어요? 독감 입원 7년 만에 최다",
+   "published": "2026-12-18T04:14:56+00:00",
+   "views": 196
+  },
+  {
+   "id": "rpA4_DoSMXM",
+   "ch": "sh",
+   "kind": "short",
+   "title": "엘리베이터 줄이 끊어지면 정말 떨어질까?",
+   "published": "2026-12-17T13:00:24+00:00",
+   "views": 1083
+  },
+  {
+   "id": "Suyhg-MzZcE",
+   "ch": "gy",
+   "kind": "long",
+   "title": "국제시장 첫 장면 그 배, 승객 정원 12명에 1만 4천 명이 탔다, 흥남철수작전",
+   "published": "2026-12-17T07:30:11+00:00",
+   "views": 24
+  },
+  {
+   "id": "9zx8rNPJMGM",
+   "ch": "sh",
+   "kind": "short",
+   "title": "미국 정부가 고른 장 건강 음식, 김치였어요",
+   "published": "2026-12-17T07:00:05+00:00",
+   "views": 1028
+  },
+  {
+   "id": "t7BqZPHKtnU",
+   "ch": "sh",
+   "kind": "short",
+   "title": "아시아나 마지막 기내방송, 승무원이 울먹인 한마디",
+   "published": "2026-12-16T12:12:39+00:00",
+   "views": 2692
+  },
+  {
+   "id": "lHdmX-Hafgw",
+   "ch": "gy",
+   "kind": "long",
+   "title": "화엄사를 불태우라는 명령, 문짝만 태운 경찰이 있었다",
+   "published": "2026-12-16T09:08:59+00:00",
+   "views": 16
+  },
+  {
+   "id": "VSpT474QSSg",
+   "ch": "gy",
+   "kind": "short",
+   "title": "1910년 명동의 여섯 형제가 전 재산을 팔아 만주에 세운 것",
+   "published": "2026-12-16T07:09:09+00:00",
+   "post": "https://www.sharehows.com/gyeot/lee-siyoung-six-brothers/",
+   "views": 1217
+  },
+  {
+   "id": "s6bcs2zxOXA",
+   "ch": "sh",
+   "kind": "short",
+   "title": "인스타에 저장한 맛집, 이제 AI가 주말 일정 짜 줘요 | 메타 뮤즈 한국 상륙",
+   "published": "2026-12-13T12:00:00+00:00",
+   "views": 658
+  },
+  {
+   "id": "8LdBCFi5bfU",
+   "ch": "gy",
+   "kind": "short",
+   "title": "남긴 건 담요 반 장, 광주가 통곡하며 보낸 간호사 서서평",
+   "published": "2026-12-13T08:40:23+00:00",
+   "post": "https://sharehows.com/gyeot/",
+   "views": 1215
+  },
+  {
+   "id": "tNvdxn4AM4Q",
+   "ch": "en",
+   "kind": "short",
+   "title": "Why Koreans Turn Away When They Drink",
+   "published": "2026-12-12T07:53:28+00:00",
+   "views": 339
+  },
+  {
+   "id": "aCQJigvz9jE",
+   "ch": "gy",
+   "kind": "long",
+   "title": "영화 1987 그 장면, 감옥 편지를 진짜 나른 교도관이 있었다",
+   "published": "2026-12-12T01:24:43+00:00",
+   "views": 40
+  },
+  {
+   "id": "tS3fo3dHZEU",
+   "ch": "hts",
+   "kind": "short",
+   "title": "A Kingdom Most Visitors Never Hear Of? 2 Hours from Seoul #shorts",
+   "published": "2026-12-07T09:00:24+00:00",
+   "views": 405
+  },
+  {
+   "id": "kt2gNVuT58s",
+   "ch": "hts",
+   "kind": "short",
+   "title": "Seoul's subway line with no last stop #shorts",
+   "published": "2026-12-06T09:00:39+00:00",
+   "post": "https://www.sharehows.com/korea-first-trip-101/",
+   "views": 140
+  },
+  {
+   "id": "JihLzTI3A9k",
+   "ch": "tn",
+   "kind": "short",
+   "title": "마드리드 식당에서 갑자기 아리랑이 흘러나왔다",
+   "published": "2026-12-03T06:39:02+00:00",
+   "views": 1036
+  },
+  {
+   "id": "IwZHR8GYVHE",
+   "ch": "hts",
+   "kind": "short",
+   "title": "Seoul in winter is colder than you think #shorts",
+   "published": "2026-12-02T09:00:15+00:00",
+   "post": "https://www.sharehows.com/korea-first-trip-101/#s018",
+   "views": 34
+  },
+  {
+   "id": "-WvSbZ7LFb4",
+   "ch": "hts",
+   "kind": "short",
+   "title": "Lost in Korea? Call 1330 (free travel helpline) #shorts",
+   "published": "2026-12-01T09:00:30+00:00",
+   "post": "https://www.sharehows.com/korea-first-trip-101/#s010",
+   "views": 44
+  },
+  {
+   "id": "WdOuLQGCSNA",
+   "ch": "hts",
+   "kind": "short",
+   "title": "Seoul subway station numbers are a secret code #shorts",
+   "published": "2026-11-30T12:00:33+00:00",
+   "post": "https://www.sharehows.com/korea-first-trip-101/",
+   "views": 55
+  },
+  {
+   "id": "cHBp1iGLC48",
+   "ch": "hts",
+   "kind": "short",
+   "title": "Why Korean elevators say F instead of 4 #shorts",
+   "published": "2026-11-30T09:00:02+00:00",
+   "post": "https://www.sharehows.com/korea-first-trip-101/#s020",
+   "views": 770
+  },
+  {
+   "id": "ZKl9QkORbzc",
+   "ch": "hts",
+   "kind": "short",
+   "title": "Is This River Shaped Like Korea? 🇰🇷 2 Hours from Seoul #shorts",
+   "published": "2026-11-29T09:00:26+00:00",
+   "post": "https://www.sharehows.com/korea-first-trip-101/",
+   "views": 318
+  },
+  {
+   "id": "Qc_gIixdBp0",
+   "ch": "en",
+   "kind": "short",
+   "title": "Tie a tie in 9 seconds | LIFEHACK NOTES No.16",
+   "published": "2026-11-26T13:00:07+00:00",
+   "views": 546
+  },
+  {
+   "id": "HiCn7XYrU38",
+   "ch": "en",
+   "kind": "short",
+   "title": "Item longer than the box? No new box needed | LIFEHACK NOTES No.15",
+   "published": "2026-11-25T13:00:32+00:00",
+   "views": 386
+  },
+  {
+   "id": "tifDUHdQVI4",
+   "ch": "en",
+   "kind": "short",
+   "title": "74×87 in your head: 3 steps | LIFEHACK NOTES No.14",
+   "published": "2026-11-24T13:00:21+00:00",
+   "views": 445
+  },
+  {
+   "id": "JAjfAoEU7I8",
+   "ch": "en",
+   "kind": "short",
+   "title": "A dry Christmas tree catches fire — 31 seconds later | This Is Real",
+   "published": "2026-11-23T08:43:37+00:00",
+   "views": 1539
+  },
+  {
+   "id": "-g-Ib7HoIh8",
+   "ch": "en",
+   "kind": "short",
+   "title": "Charger cable breaking at the neck? Wrap it like this",
+   "published": "2026-11-22T13:00:24+00:00",
+   "views": 1172
+  },
+  {
+   "id": "5nKhaKpQBnk",
+   "ch": "en",
+   "kind": "short",
+   "title": "Turn an old calendar into a gift bag",
+   "published": "2026-11-21T13:00:29+00:00",
+   "views": 237
+  },
+  {
+   "id": "JHwfl-Y3l4U",
+   "ch": "en",
+   "kind": "short",
+   "title": "3 hair dryer hacks beyond drying hair",
+   "published": "2026-11-20T13:00:39+00:00",
+   "views": 1207
+  },
+  {
+   "id": "Bs_hdRN0K3k",
+   "ch": "tn",
+   "kind": "short",
+   "title": "요즘 한국사람이 해외에 가면 생기는 일",
+   "published": "2026-11-09T10:00:36+00:00",
+   "views": 1668
+  },
+  {
+   "id": "dbT-oXe3iAc",
+   "ch": "tn",
+   "kind": "long",
+   "title": "스페인 타파스집 모녀에게 한글 이름을 선물했더니",
+   "published": "2026-10-27T07:02:57+00:00",
+   "views": 43
+  },
+  {
+   "id": "MU_itddYvlY",
+   "ch": "tn",
+   "kind": "short",
+   "title": "요즘 해외 나가면 이런 일이 생깁니다",
+   "published": "2026-10-25T02:42:46+00:00",
+   "views": 1486
+  },
+  {
+   "id": "JLW_tu1teTQ",
+   "ch": "dc",
+   "kind": "short",
+   "title": "수업 중 급똥 신호 왔을 때 2018 vs 2026",
+   "published": "2026-10-23T11:10:00+00:00",
+   "views": 7931
+  },
+  {
+   "id": "RvCMD7uYRWc",
+   "ch": "dc",
+   "kind": "short",
+   "title": "2018년 단발병 대처법 vs 2026년 대처법",
+   "published": "2026-10-23T10:14:01+00:00",
+   "views": 1172
+  },
+  {
+   "id": "O9wni4fIYqk",
+   "ch": "tn",
+   "kind": "short",
+   "title": "마드리드 중국집 사장님께 \"한국에 차려 주세요\" 했더니 돌아온 답",
+   "published": "2026-10-18T06:51:04+00:00",
+   "views": 1100
+  },
+  {
+   "id": "d1vLjCoM8k8",
+   "ch": "tn",
+   "kind": "short",
+   "title": "마드리드 프라도 미술관, 15유로 아끼는 법 (무료 입장 시간)",
+   "published": "2026-10-17T07:56:26+00:00",
+   "views": 1454
+  },
+  {
+   "id": "aAu0JNIC0Ms",
+   "ch": "tn",
+   "kind": "long",
+   "title": "마드리드에서 너무 맛있어서 이틀연속 또간집, 홍콩지",
+   "published": "2026-10-09T08:38:57+00:00",
+   "views": 121
+  },
+  {
+   "id": "Z2WjiZrnER8",
+   "ch": "tn",
+   "kind": "long",
+   "title": "마드리드 걷다 보면 재밌는데, 인생맛집도 찾고 프라도 미술관 공짜 관람까지",
+   "published": "2026-10-06T08:57:35+00:00",
+   "views": 132
+  },
+  {
+   "id": "IKZXs9We_eA",
+   "ch": "dc",
+   "kind": "short",
+   "title": "회사에서 졸릴 때 몰래 자는 방법",
+   "published": "2026-01-20T08:48:46+00:00",
+   "views": 2978
+  },
+  {
+   "id": "wW9BQ8Z62_4",
+   "ch": "dc",
+   "kind": "short",
+   "title": "매운거 먹었을 때 대처법",
+   "published": "2026-01-18T11:49:06+00:00",
+   "views": 1810
+  },
+  {
+   "id": "OFKFO6JWUkg",
+   "ch": "dc",
+   "kind": "short",
+   "title": "음식 빨리 먹고 싶은데 친구가 SNS 중독자 라면?",
+   "published": "2026-01-13T09:49:15+00:00",
+   "views": 7166
+  },
+  {
+   "id": "zy04DSVQuxw",
+   "ch": "dc",
+   "kind": "short",
+   "title": "테토녀의 급똥 대처법",
+   "published": "2025-12-30T04:25:47+00:00",
+   "views": 46724
+  },
+  {
+   "id": "V1dPeIWiZUI",
+   "ch": "dc",
+   "kind": "short",
+   "title": "추워도 겨울이 좋은 이유",
+   "published": "2025-12-29T14:05:22+00:00",
+   "views": 1782
+  },
+  {
+   "id": "1A_ZTcbURQI",
+   "ch": "dc",
+   "kind": "long",
+   "title": "첫사랑 대처법 시리즈",
+   "published": "2025-03-29T10:30:45+00:00",
+   "views": 0
+  }
+ ]
+}

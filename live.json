@@ -1,0 +1,38 @@
+{
+ "updated": "2026-12-19T21:43:34.391Z",
+ "sources": {
+  "fx": "Frankfurter (central bank reference rates)",
+  "weather": "Korea Meteorological Administration, ultra-short-term observation (Seoul)",
+  "air": "AirKorea (Korea Environment Corporation), Seoul station average"
+ },
+ "fx": {
+  "date": "2026-12-19",
+  "usd_krw": 1344.74,
+  "per_1000_krw": {
+   "USD": 0.744,
+   "ARS": 1204.7,
+   "BRL": 4.241,
+   "CLP": 754.1,
+   "CNY": 4.983,
+   "COP": 2572.3,
+   "EUR": 0.694,
+   "JPY": 120.2,
+   "MXN": 14.9,
+   "PEN": 2.58
+  }
+ },
+ "weather": {
+  "at": "202612200500",
+  "temp_c": -4.3,
+  "rain_1h_mm": 0,
+  "humidity": 46,
+  "wind_ms": 1.4,
+  "precip_type": 0
+ },
+ "air": {
+  "at": "2026-12-20 06:00",
+  "pm10": 20,
+  "pm25": 10,
+  "stations": 40
+ }
+}
