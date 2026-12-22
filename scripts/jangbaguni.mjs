@@ -52,8 +52,18 @@ async function fetchItem(ct, it) {
     let j;
     for (let a = 0; a < 3; a++) {
       try {
+        const t0 = Date.now();
         const r = await fetch(u); const t = await r.text();
-        j = JSON.parse(t); break;
+        const sec = ((Date.now() - t0) / 1000).toFixed(1);
+        try { j = JSON.parse(t); } catch (pe) {
+          console.log(`${it} p${page}: HTTP ${r.status}, ${sec}s, not JSON: ${t.split(KEY).join('***').replace(/\s+/g, ' ').slice(0, 300)}`);
+          throw pe;
+        }
+        const h = j?.response?.header;
+        if (page === 1 && !(j?.response?.body?.items?.item)) {
+          console.log(`${it} p1: HTTP ${r.status}, ${sec}s, header ${JSON.stringify(h ?? null)}, body ${JSON.stringify(j).split(KEY).join('***').slice(0, 300)}`);
+        }
+        break;
       } catch (e) { if (a === 2) throw new Error(`${it} p${page}: ${String(e).slice(0, 80)}`); await new Promise(s => setTimeout(s, 2000)); }
     }
     const b = j?.response?.body; const items = b?.items?.item || [];
