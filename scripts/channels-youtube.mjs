@@ -1,6 +1,6 @@
 // 쉐하 유튜브 채널들의 최신 영상을 공개 RSS에서 모아 out/yt-latest.json 으로 씁니다. 키 없음.
 // sharehows.com 첫 화면의 '방금 올라온 영상' 띠(sharehows-theme partials/sh/portal-videos.hbs)가 읽습니다.
-// 채널을 더하거나 빼려면 아래 CH에 한 줄. 채널마다 최신 8편까지 담고, 섞는 일(최신순·채널당 최대 4편)은 테마가 합니다.
+// 채널을 더하거나 빼려면 아래 CH에 한 줄. 채널마다 최신 15편까지 담고, 섞는 일(최신순·채널당 최대 4편)은 테마가 합니다.
 import { writeFileSync, mkdirSync } from 'node:fs';
 const CH = [
   { key: 'sh', name: '쉐어하우스', id: 'UCXXBlFfsU0KpJQFdiZygqXA', url: 'https://www.youtube.com/@ShareHows' },
@@ -10,7 +10,7 @@ const CH = [
   { key: 'tn', name: '틈나행', id: 'UCMiW86RX-1p3mi7AApzkrSw', url: 'https://www.youtube.com/@tumna.travel' },
   { key: 'dc', name: '대처법', id: 'UCBb9HTiHgieWmcX6GHp64dg', url: 'https://www.youtube.com/@%EB%8C%80%EC%B2%98%EB%B2%95' },
 ];
-const PER = 8;
+const PER = 15; // RSS가 주는 최대. 띠는 칩을 고르면 8편까지 보여 주고, 나머지는 레이어 플레이어의 '쉐하 영상 더 보기'가 씀
 const PREV = 'https://raw.githubusercontent.com/sociallog/sharehows-data/data/yt-latest.json';
 const dec = s => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 mkdirSync('out', { recursive: true });
@@ -39,6 +39,8 @@ for (const c of CH) {
         title: dec((e.match(/<title>([^<]*)/) || [])[1] || ''),
         published: (e.match(/<published>([^<]+)/) || [])[1] || '',
         ...(post ? { post } : {}),
+        // 영상 설명글: 첫 화면 레이어 플레이어(sharehows-theme sh/portal-player.hbs)가 보여 줌
+        ...(desc.trim() ? { desc: desc.trim().slice(0, 1200) } : {}),
         views: +((e.match(/<media:statistics views="(\d+)"/) || [])[1] || 0),
       });
       if (got.length >= PER) break;
