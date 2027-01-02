@@ -1,0 +1,28 @@
+{
+ "updated": "2027-01-02T18:44:32.333Z",
+ "sources": {
+  "fx": "Frankfurter (central bank reference rates)"
+ },
+ "fx": {
+  "date": "2027-01-02",
+  "usd_krw": 1331.45,
+  "per_1000_krw": {
+   "USD": 0.751,
+   "ARS": 1223.1,
+   "BRL": 4.282,
+   "CLP": 768.2,
+   "CNY": 5.006,
+   "COP": 2595.2,
+   "EUR": 0.709,
+   "JPY": 122.1,
+   "MXN": 15,
+   "PEN": 2.629
+  }
+ },
+ "weather": {
+  "error": "fetch failed"
+ },
+ "air": {
+  "error": "fetch failed"
+ }
+}
